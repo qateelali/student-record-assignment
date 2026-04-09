@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Record System</title>
+
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+
+<h1>Student Record System</h1>
+<p class="description">
+    This table shows student data with search and sorting features.
+</p>
+
+<table id="studentTable" class="display">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Age</th>
+        </tr>
+    </thead>
+   <tbody>
+    <tr><td>Emma Johnson</td><td>Computer Science</td><td>20</td></tr>
+    <tr><td>Liam Smith</td><td>Mechanical Engineering</td><td>22</td></tr>
+    <tr><td>Olivia Brown</td><td>Graphic Design</td><td>21</td></tr>
+    <tr><td>Noah Wilson</td><td>Cyber Security</td><td>23</td></tr>
+    <tr><td>Sophia Taylor</td><td>Data Science</td><td>22</td></tr>
+    <tr><td>Jackson Miller</td><td>Software Engineering</td><td>24</td></tr>
+</tbody>
+</table>
+
+<script>
+    $(document).ready(function() {
+        $('#studentTable').DataTable();
+    });
+</script>
+<h2>Design Rationale</h2>
+
+<p>
+In this assignment, I created a student record table using the DataTables plugin.
+The purpose was to make a simple table more interactive and user-friendly.
+</p>
+
+<p>
+I selected this plugin because it is easy to use and provides features like search,
+sorting, and pagination without much coding. It is also useful in real-world projects.
+</p>
+
+<p>
+In the future, this project can be improved by connecting it with a database like Firebase
+to make the data dynamic.
+</p>
+</body>
+</html>
